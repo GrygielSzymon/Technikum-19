@@ -1,0 +1,13 @@
+src
+ - naglowek
+    - header.js
+ - oferta
+    -letnie 
+      - zdjecia
+    -zimowe
+      - zdjecia
+    - Buty.js
+    - WyswietlButy.js
+ - stopka
+    - Data.js
+    - Footer.js

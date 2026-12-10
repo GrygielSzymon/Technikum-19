@@ -1,0 +1,42 @@
+body{
+  background-color: aqua;
+  margin: 25px;
+}
+h1{
+  text-align: center;
+  color: darkblue;
+}
+table{
+  width: 90%;
+  border-collapse: collapse;
+  background-color:cornflowerblue;
+}
+th{
+  color: mediumblue;
+  font-size: 20px;
+  border: 2px solid blue;
+  padding: 20px;
+}
+td{
+  border: 2px solid blue;
+  padding: 20px;
+  text-align: center;
+  color: black;
+}
+tr:nth-child(odd) {
+    background-color: rgb(26, 158, 219);
+}
+td:nth-child(3){
+  color: rgb(57, 57, 231);
+}
+.dim {
+  color: red;
+  text-align: left;
+}
+.result {
+  color: #8b006b;
+}
+
+img{
+  width: 150px;
+}

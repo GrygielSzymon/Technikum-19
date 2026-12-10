@@ -1,0 +1,45 @@
+body{
+    background-color: lightgreen;
+}
+header h1{
+    color: red;
+    text-align: center;
+}
+
+nav{
+    display: flex;
+    justify-content: center;
+}
+
+nav button{
+    margin: 5px;
+}
+
+main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.butKarta {
+    display: flex;
+    align-items: center;
+}
+
+.butKarta img {
+    border-radius: 10px;
+    border: 2px solid lightgreen;
+    width: 250px;
+    height: auto;
+    margin: 10px;
+}
+
+.butKarta button{
+    margin: 5px;
+}
+
+
+
+footer p{
+    text-align: center;
+}

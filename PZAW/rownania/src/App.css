@@ -1,0 +1,97 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: white;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #222;
+}
+
+.App {
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px 25px;
+}
+
+header {
+  text-align: center;
+}
+
+header h2 {
+  color: darkred;
+  font-size: 30px;
+  font-style: italic;
+  font-weight: bold;
+  margin-bottom: 25px;
+}
+
+header h3 {
+  color: brown;
+  font-size: 21px;
+  margin-bottom: 20px;
+}
+
+hr {
+  border-top: 2px solid #ccc;
+  margin: 20px 0 30px;
+}
+
+.ogolna {
+  text-align: center;
+}
+
+.ogolna h4:first-child, main h4, .result h4 {
+  color: blueviolet;
+  text-decoration: underline;
+  font-size: 18px;
+  margin-bottom: 25px;
+}
+
+.ogolna h4 {
+  color: darkblue;
+  font-size: 15px;
+  margin: 20px 0;
+  font-weight: bold;
+}
+
+.info {
+  max-width: 400px;
+  margin: 25px auto;
+  color: blue;
+  font-size: 11px;
+  font-style: italic;
+  font-weight: bold;
+  text-align: left;
+}
+
+main{
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+}
+
+.mainLeft{
+  margin: 10px;
+  text-align: left;
+}
+.mainRight{
+  margin: 10px;
+}
+
+
+
+footer{
+  text-align: center;
+}
+
+footer h4{
+  color: black;
+  font-size: 15px;
+  margin: 20px 0;
+  font-weight: bold;
+}
+
+
