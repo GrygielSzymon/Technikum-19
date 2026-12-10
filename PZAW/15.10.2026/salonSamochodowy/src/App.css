@@ -1,0 +1,34 @@
+body{
+  background-color: black;
+}
+
+.App {
+  text-align: center;
+}
+header img{
+  width: 10%;
+}
+h1{
+  color: RGB(212,166,55);
+}
+h2{
+  color: RGB(212,166,55);
+}
+h3{
+  color: RGB(192,192,192);
+}
+h5{
+  color: rgb(139, 107, 107);
+  text-align: center;
+}
+.AppLeft{
+  float: left;
+  width: 50%;
+}
+.AppLeft img{
+  height: 250px;
+}
+
+.AppRight img{
+  height: 250px;
+}
