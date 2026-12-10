@@ -1,0 +1,22 @@
+body{
+  background-color: yellow;
+}
+h1{
+  text-align: center;
+  color: blue;
+}
+
+table img{
+  height: 100px;
+}
+table{
+  color: red;
+  background-color: gray;
+}
+table, th, td{
+  border: 2px solid black;
+  border-collapse: collapse;
+}
+table li{
+  list-style-type: "*";
+}

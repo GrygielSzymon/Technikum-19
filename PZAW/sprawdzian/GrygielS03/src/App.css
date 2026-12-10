@@ -1,0 +1,32 @@
+body{
+  background-color: yellow;
+}
+header h1{
+  font-weight: bold;
+  text-decoration: underline;
+  text-align: center;
+  color: green;
+}
+main{
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+}
+.kwiatClass{
+  margin: 30px;
+  text-align: center;
+}
+.kwiatClass img{
+  width: 200px;
+}
+.kwiatClass button{
+  margin: 15px;
+}
+.kwiatClass p{
+  color: blue;
+}
+.kwiatClass h3{
+  font-style: italic;
+  text-decoration: underline;
+  color: blue;
+}
